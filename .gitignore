@@ -1,0 +1,51 @@
+# ── Delphi compilados ──────────────────────────────────────────────────────────
+*.dcu
+*.dcp
+*.dcpil
+*.dpu
+*.exe
+*.dll
+*.bpl
+*.bpi
+*.lib
+*.exp
+*.res
+*.rsm
+*.map
+*.drc
+*.lnk
+*.local
+
+# ── Output directories ─────────────────────────────────────────────────────────
+Win32/
+Win64/
+Linux64/
+Android/
+Android64/
+iOSDevice64/
+iOSSimulator/
+OSX64/
+
+# ── Projetos e histórico do IDE ────────────────────────────────────────────────
+*.identcache
+*.projdata
+*.tvsconfig
+*.dsk
+__recovery__/
+ModelSupport_*/
+
+# ── Arquivos temporários ───────────────────────────────────────────────────────
+*.~*
+*.bak
+*.log
+*.stat
+
+# ── Histórico de backup do IDE ─────────────────────────────────────────────────
+*.~pas
+*.~dfm
+*.~dpr
+*.~dpk
+
+# ── GIT interno ────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
