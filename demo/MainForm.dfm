@@ -1,7 +1,7 @@
 object FormMain: TFormMain
   Left = 0
   Top = 0
-  Caption = 'Toast4D — Demo'
+  Caption = 'Toast4D '#226#8364#8221' Demo'
   ClientHeight = 450
   ClientWidth = 720
   Color = 2039583
